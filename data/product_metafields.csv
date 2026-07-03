@@ -1,0 +1,16 @@
+handle,sku,lead_time,manufacturer_part_number,material,case_pack,primary_application,datasheet_url
+sealed-ball-bearing-6205-2rs,BRG-6205-2RS,2-3 business days,MFG-6205-2RS,Chrome steel,50,Conveyors and electric motors,https://example.com/datasheets/BRG-6205-2RS.pdf
+shielded-ball-bearing-6001-zz,BRG-6001-ZZ,1-2 business days,MFG-6001-ZZ,Chrome steel,100,Small motors and rollers,https://example.com/datasheets/BRG-6001-ZZ.pdf
+pillow-block-bearing-ucp204,BRG-UCP204,3-5 business days,MFG-UCP204,Cast iron housing,12,Conveyor shafts and support rollers,https://example.com/datasheets/BRG-UCP204.pdf
+hex-bolt-m8-x-40mm,FST-HB-M8-40,1-2 business days,DIN933-M8X40,Stainless steel,250,Machine assembly and brackets,https://example.com/datasheets/FST-HB-M8-40.pdf
+flat-washer-m8,FST-WASH-M8,1-2 business days,DIN125-M8,Zinc plated steel,500,Fastening and assembly,https://example.com/datasheets/FST-WASH-M8.pdf
+hex-nut-m8,FST-NUT-M8,1-2 business days,DIN934-M8,Zinc plated steel,500,Fastening and assembly,https://example.com/datasheets/FST-NUT-M8.pdf
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,PNE-CYL-32-100,4-6 business days,PC32-100,Aluminum body,4,Automation fixtures and machine guarding,https://example.com/datasheets/PNE-CYL-32-100.pdf
+push-to-connect-fitting-1-4-inch-to-6mm,PNE-FIT-14-6,1-2 business days,PTC-14-6,Nickel plated brass,50,Pneumatic tubing and air lines,https://example.com/datasheets/PNE-FIT-14-6.pdf
+air-pressure-regulator-1-4-inch,PNE-REG-14,2-3 business days,AR-14,Aluminum and brass,10,Compressed air systems,https://example.com/datasheets/PNE-REG-14.pdf
+linear-guide-rail-500mm,MOT-LGR-500,5-7 business days,LG500-15,Hardened steel,2,CNC equipment and automation,https://example.com/datasheets/MOT-LGR-500.pdf
+timing-belt-htd-5m-1000mm,MOT-BELT-HTD5M,2-3 business days,HTD5M-1000,Rubber and fiberglass,10,Packaging equipment and conveyors,https://example.com/datasheets/MOT-BELT-HTD5M.pdf
+timing-pulley-20-tooth-5m,MOT-PULLEY-20T,2-3 business days,TP20-5M-15,Aluminum,10,Motion transfer assemblies,https://example.com/datasheets/MOT-PULLEY-20T.pdf
+torque-wrench-10-80-nm,TLS-TW-80,3-5 business days,TW10-80,Steel,1,Assembly and maintenance,https://example.com/datasheets/TLS-TW-80.pdf
+digital-caliper-150mm,TLS-CAL-6,2-3 business days,DC6-150,Stainless steel,1,Inspection and quality control,https://example.com/datasheets/TLS-CAL-6.pdf
+metric-hex-key-set,TLS-HEX-SET,1-2 business days,HX-METRIC,Chrome vanadium steel,12,Maintenance and repair,https://example.com/datasheets/TLS-HEX-SET.pdf

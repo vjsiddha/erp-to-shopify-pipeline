@@ -1,0 +1,91 @@
+handle,namespace,key,type,value
+sealed-ball-bearing-6205-2rs,custom,lead_time,single_line_text_field,2-3 business days
+sealed-ball-bearing-6205-2rs,custom,manufacturer_part_number,single_line_text_field,MFG-6205-2RS
+sealed-ball-bearing-6205-2rs,custom,material,single_line_text_field,Chrome steel
+sealed-ball-bearing-6205-2rs,custom,case_pack,number_integer,50
+sealed-ball-bearing-6205-2rs,custom,primary_application,multi_line_text_field,Conveyors and electric motors
+sealed-ball-bearing-6205-2rs,custom,datasheet_url,url,https://example.com/datasheets/BRG-6205-2RS.pdf
+shielded-ball-bearing-6001-zz,custom,lead_time,single_line_text_field,1-2 business days
+shielded-ball-bearing-6001-zz,custom,manufacturer_part_number,single_line_text_field,MFG-6001-ZZ
+shielded-ball-bearing-6001-zz,custom,material,single_line_text_field,Chrome steel
+shielded-ball-bearing-6001-zz,custom,case_pack,number_integer,100
+shielded-ball-bearing-6001-zz,custom,primary_application,multi_line_text_field,Small motors and rollers
+shielded-ball-bearing-6001-zz,custom,datasheet_url,url,https://example.com/datasheets/BRG-6001-ZZ.pdf
+pillow-block-bearing-ucp204,custom,lead_time,single_line_text_field,3-5 business days
+pillow-block-bearing-ucp204,custom,manufacturer_part_number,single_line_text_field,MFG-UCP204
+pillow-block-bearing-ucp204,custom,material,single_line_text_field,Cast iron housing
+pillow-block-bearing-ucp204,custom,case_pack,number_integer,12
+pillow-block-bearing-ucp204,custom,primary_application,multi_line_text_field,Conveyor shafts and support rollers
+pillow-block-bearing-ucp204,custom,datasheet_url,url,https://example.com/datasheets/BRG-UCP204.pdf
+hex-bolt-m8-x-40mm,custom,lead_time,single_line_text_field,1-2 business days
+hex-bolt-m8-x-40mm,custom,manufacturer_part_number,single_line_text_field,DIN933-M8X40
+hex-bolt-m8-x-40mm,custom,material,single_line_text_field,Stainless steel
+hex-bolt-m8-x-40mm,custom,case_pack,number_integer,250
+hex-bolt-m8-x-40mm,custom,primary_application,multi_line_text_field,Machine assembly and brackets
+hex-bolt-m8-x-40mm,custom,datasheet_url,url,https://example.com/datasheets/FST-HB-M8-40.pdf
+flat-washer-m8,custom,lead_time,single_line_text_field,1-2 business days
+flat-washer-m8,custom,manufacturer_part_number,single_line_text_field,DIN125-M8
+flat-washer-m8,custom,material,single_line_text_field,Zinc plated steel
+flat-washer-m8,custom,case_pack,number_integer,500
+flat-washer-m8,custom,primary_application,multi_line_text_field,Fastening and assembly
+flat-washer-m8,custom,datasheet_url,url,https://example.com/datasheets/FST-WASH-M8.pdf
+hex-nut-m8,custom,lead_time,single_line_text_field,1-2 business days
+hex-nut-m8,custom,manufacturer_part_number,single_line_text_field,DIN934-M8
+hex-nut-m8,custom,material,single_line_text_field,Zinc plated steel
+hex-nut-m8,custom,case_pack,number_integer,500
+hex-nut-m8,custom,primary_application,multi_line_text_field,Fastening and assembly
+hex-nut-m8,custom,datasheet_url,url,https://example.com/datasheets/FST-NUT-M8.pdf
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,custom,lead_time,single_line_text_field,4-6 business days
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,custom,manufacturer_part_number,single_line_text_field,PC32-100
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,custom,material,single_line_text_field,Aluminum body
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,custom,case_pack,number_integer,4
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,custom,primary_application,multi_line_text_field,Automation fixtures and machine guarding
+compact-pneumatic-cylinder-32mm-bore-100mm-stroke,custom,datasheet_url,url,https://example.com/datasheets/PNE-CYL-32-100.pdf
+push-to-connect-fitting-1-4-inch-to-6mm,custom,lead_time,single_line_text_field,1-2 business days
+push-to-connect-fitting-1-4-inch-to-6mm,custom,manufacturer_part_number,single_line_text_field,PTC-14-6
+push-to-connect-fitting-1-4-inch-to-6mm,custom,material,single_line_text_field,Nickel plated brass
+push-to-connect-fitting-1-4-inch-to-6mm,custom,case_pack,number_integer,50
+push-to-connect-fitting-1-4-inch-to-6mm,custom,primary_application,multi_line_text_field,Pneumatic tubing and air lines
+push-to-connect-fitting-1-4-inch-to-6mm,custom,datasheet_url,url,https://example.com/datasheets/PNE-FIT-14-6.pdf
+air-pressure-regulator-1-4-inch,custom,lead_time,single_line_text_field,2-3 business days
+air-pressure-regulator-1-4-inch,custom,manufacturer_part_number,single_line_text_field,AR-14
+air-pressure-regulator-1-4-inch,custom,material,single_line_text_field,Aluminum and brass
+air-pressure-regulator-1-4-inch,custom,case_pack,number_integer,10
+air-pressure-regulator-1-4-inch,custom,primary_application,multi_line_text_field,Compressed air systems
+air-pressure-regulator-1-4-inch,custom,datasheet_url,url,https://example.com/datasheets/PNE-REG-14.pdf
+linear-guide-rail-500mm,custom,lead_time,single_line_text_field,5-7 business days
+linear-guide-rail-500mm,custom,manufacturer_part_number,single_line_text_field,LG500-15
+linear-guide-rail-500mm,custom,material,single_line_text_field,Hardened steel
+linear-guide-rail-500mm,custom,case_pack,number_integer,2
+linear-guide-rail-500mm,custom,primary_application,multi_line_text_field,CNC equipment and automation
+linear-guide-rail-500mm,custom,datasheet_url,url,https://example.com/datasheets/MOT-LGR-500.pdf
+timing-belt-htd-5m-1000mm,custom,lead_time,single_line_text_field,2-3 business days
+timing-belt-htd-5m-1000mm,custom,manufacturer_part_number,single_line_text_field,HTD5M-1000
+timing-belt-htd-5m-1000mm,custom,material,single_line_text_field,Rubber and fiberglass
+timing-belt-htd-5m-1000mm,custom,case_pack,number_integer,10
+timing-belt-htd-5m-1000mm,custom,primary_application,multi_line_text_field,Packaging equipment and conveyors
+timing-belt-htd-5m-1000mm,custom,datasheet_url,url,https://example.com/datasheets/MOT-BELT-HTD5M.pdf
+timing-pulley-20-tooth-5m,custom,lead_time,single_line_text_field,2-3 business days
+timing-pulley-20-tooth-5m,custom,manufacturer_part_number,single_line_text_field,TP20-5M-15
+timing-pulley-20-tooth-5m,custom,material,single_line_text_field,Aluminum
+timing-pulley-20-tooth-5m,custom,case_pack,number_integer,10
+timing-pulley-20-tooth-5m,custom,primary_application,multi_line_text_field,Motion transfer assemblies
+timing-pulley-20-tooth-5m,custom,datasheet_url,url,https://example.com/datasheets/MOT-PULLEY-20T.pdf
+torque-wrench-10-80-nm,custom,lead_time,single_line_text_field,3-5 business days
+torque-wrench-10-80-nm,custom,manufacturer_part_number,single_line_text_field,TW10-80
+torque-wrench-10-80-nm,custom,material,single_line_text_field,Steel
+torque-wrench-10-80-nm,custom,case_pack,number_integer,1
+torque-wrench-10-80-nm,custom,primary_application,multi_line_text_field,Assembly and maintenance
+torque-wrench-10-80-nm,custom,datasheet_url,url,https://example.com/datasheets/TLS-TW-80.pdf
+digital-caliper-150mm,custom,lead_time,single_line_text_field,2-3 business days
+digital-caliper-150mm,custom,manufacturer_part_number,single_line_text_field,DC6-150
+digital-caliper-150mm,custom,material,single_line_text_field,Stainless steel
+digital-caliper-150mm,custom,case_pack,number_integer,1
+digital-caliper-150mm,custom,primary_application,multi_line_text_field,Inspection and quality control
+digital-caliper-150mm,custom,datasheet_url,url,https://example.com/datasheets/TLS-CAL-6.pdf
+metric-hex-key-set,custom,lead_time,single_line_text_field,1-2 business days
+metric-hex-key-set,custom,manufacturer_part_number,single_line_text_field,HX-METRIC
+metric-hex-key-set,custom,material,single_line_text_field,Chrome vanadium steel
+metric-hex-key-set,custom,case_pack,number_integer,12
+metric-hex-key-set,custom,primary_application,multi_line_text_field,Maintenance and repair
+metric-hex-key-set,custom,datasheet_url,url,https://example.com/datasheets/TLS-HEX-SET.pdf
